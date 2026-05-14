@@ -1,0 +1,50 @@
+Se este projeto foi útil para você, considere:
+
+⭐ Dar uma estrela no GitHub
+🍴 Fazer um fork
+📢 Compartilhar com amigos
+💬 Deixar feedback
+
+
+
+
+---
+
+## 3) Badges e como implementá-las
+
+Badges adicionam visualidade e credibilidade. Aqui estão as principais:
+
+### Exemplos de badges
+
+```markdown
+<!-- Status -->
+![Status](https://img.shields.io/badge/Status-Ativo-success)
+
+<!-- Versão -->
+![Version](https://img.shields.io/badge/Version-1.0.0-blue)
+
+<!-- Linguagem -->
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow)
+![Python](https://img.shields.io/badge/Python-3.9+-green)
+
+<!-- Testes -->
+![Tests](https://img.shields.io/badge/Tests-Passing-brightgreen)
+![Coverage](https://img.shields.io/badge/Coverage-95%25-green)
+
+<!-- Licença -->
+![License](https://img.shields.io/badge/License-MIT-green)
+
+<!-- Downloads/Stars -->
+![GitHub stars](https://img.shields.io/github/stars/usuario/projeto)
+![GitHub forks](https://img.shields.io/github/forks/usuario/projeto)
+
+<!-- Build -->
+![Build](https://img.shields.io/badge/Build-Passing-brightgreen)
+![Maintenance](https://img.shields.io/maintenance/yes/2026)
+
+
+Sites para criar badges
+Shields.io - Biblioteca com múltiplas opções
+Badgen.net - Gerador alternativo
+GitHub Actions Badges
+

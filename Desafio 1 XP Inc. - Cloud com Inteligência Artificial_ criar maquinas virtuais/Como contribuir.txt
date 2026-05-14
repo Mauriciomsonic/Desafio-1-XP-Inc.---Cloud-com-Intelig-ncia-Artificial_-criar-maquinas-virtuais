@@ -1,0 +1,68 @@
+Apreciamos contribuições! Aqui está como você pode ajudar:
+
+Passo 1: Fork o repositório
+Clique no botão Fork no topo da página do repositório.
+
+Passo 2: Clonar seu fork
+
+bash 
+
+git clone https://github.com/seu-usuario/seu-projeto.git
+cd seu-projeto
+git remote add upstream https://github.com/usuario-original/seu-projeto.git
+
+
+Passo 3: Criar branch para sua feature
+
+bash
+
+git checkout -b feature/sua-nova-feature
+
+
+Nomeie a branch seguindo o padrão:
+
+- feature/nova-funcionalidade
+- fix/bug-corrigido
+- docs/melhorias-documentacao
+- test/novos-testes
+
+Passo 4: Fazer alterações
+Edite os arquivos necessários e commit regularmente:
+
+bash
+
+git add .
+git commit -m "feat: descrição clara da mudança"
+
+Use tipos convencionais:
+
+- feat: para novas funcionalidades
+- fix: para correções
+- docs: para documentação
+- test: para testes
+- refactor: para refatoração
+
+
+Passo 5: Push para seu fork
+
+bash
+
+git push origin feature/sua-nova-feature
+
+
+Passo 6: Criar Pull Request
+
+1 - Acesse o repositório original
+2 - Clique em New Pull Request
+3 - Selecione sua branch
+4 - Preencha a descrição (use o template fornecido)
+5 - Clique em Create Pull Request
+
+Guidelines
+
+1-Siga o style guide do projeto
+2-Execute npm run lint antes de commitar
+3- Adicione testes para novas funcionalidades
+4-Atualize a documentação conforme necessário
+5-Respeite as conventions de commits
+

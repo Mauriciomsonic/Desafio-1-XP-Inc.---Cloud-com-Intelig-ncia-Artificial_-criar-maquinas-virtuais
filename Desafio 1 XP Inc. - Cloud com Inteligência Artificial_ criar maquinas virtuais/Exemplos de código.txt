@@ -1,0 +1,101 @@
+Exemplo 1: Usando a API REST
+
+
+# GET - Listar todos os itens
+curl -X GET http://localhost:3000/api/items \
+  -H "Authorization: Bearer seu-token"
+
+# POST - Criar novo item
+curl -X POST http://localhost:3000/api/items \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer seu-token" \
+  -d '{"nome":"Novo Item","descricao":"Descrição"}'
+
+# PUT - Atualizar item
+curl -X PUT http://localhost:3000/api/items/123 \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer seu-token" \
+  -d '{"nome":"Item Atualizado"}'
+
+# DELETE - Deletar item
+curl -X DELETE http://localhost:3000/api/items/123 \
+  -H "Authorization: Bearer seu-token"
+
+
+Exemplo 2: Usando em código JavaScript
+
+import { Client } from 'seu-projeto';
+
+const client = new Client({
+  apiKey: process.env.API_KEY,
+  baseURL: 'http://localhost:3000'
+});
+
+// Listar itens
+const items = await client.items.list();
+console.log(items);
+
+// Criar item
+const newItem = await client.items.create({
+  nome: 'Novo Item',
+  descricao: 'Uma descrição'
+});
+
+// Atualizar item
+const updated = await client.items.update(newItem.id, {
+  nome: 'Item Atualizado'
+});
+
+// Deletar item
+await client.items.delete(newItem.id);
+
+
+	Exemplo 3: Usando em Python
+
+from seu_projeto import Client
+
+client = Client(api_key='sua-chave')
+
+# Listar itens
+items = client.items.list()
+for item in items:
+    print(f"ID: {item['id']}, Nome: {item['nome']}")
+
+# Criar item
+new_item = client.items.create(
+    nome='Novo Item',
+    descricao='Uma descrição'
+)
+
+# Atualizar
+client.items.update(new_item['id'], nome='Atualizado')
+
+# Deletar
+client.items.delete(new_item['id'])
+
+
+Exemplo 4: Configuração avançada
+
+import { Client, Middleware } from 'seu-projeto';
+
+const client = new Client({
+  apiKey: process.env.API_KEY,
+  baseURL: 'http://localhost:3000',
+  timeout: 5000,
+  retries: 3,
+  middlewares: [
+    new Middleware.Logger(),
+    new Middleware.Authentication()
+  ]
+});
+
+// Usar interceptadores
+client.on('request', (config) => {
+  console.log('Request:', config);
+});
+
+client.on('response', (data) => {
+  console.log('Response:', data);
+});
+
+

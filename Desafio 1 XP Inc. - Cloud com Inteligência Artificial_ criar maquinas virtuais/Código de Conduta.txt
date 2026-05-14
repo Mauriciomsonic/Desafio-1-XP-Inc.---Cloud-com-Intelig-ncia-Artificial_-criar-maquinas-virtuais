@@ -1,0 +1,13 @@
+Ao contribuir, você concorda com nosso Código de Conduta.
+
+📋 Licença
+Este projeto está licenciado sob a MIT License - veja o arquivo LICENSE para detalhes.
+
+O que a licença MIT permite
+✅ Uso comercial
+✅ Modificação
+✅ Distribuição
+✅ Uso privado
+O que você deve fazer
+⚠️ Incluir aviso de copyright
+⚠️ Incluir cópia da licença
